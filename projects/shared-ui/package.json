@@ -1,5 +1,5 @@
 {
-  "name": "@meetflow/shared-ui",
+  "name": "@NitinJogdand/shared-ui",
   "version": "0.0.2",
   "peerDependencies": {
     "@angular/common": "^17.3.0",
